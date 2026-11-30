@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-11-29</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-11-30</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (`★ 3359`)
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** (`★ 3633`)
   _The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more._
 
-- **[Basil0879/steam-game-idler](https://github.com/Basil0879/steam-game-idler)** (`★ 1234`)
-  _Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows._
-
-- **[linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)** (`★ 767`)
+- **[linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)** (`★ 836`)
   _交互式电子电路学堂：用可以动手拨弄的仿真学电路_
 
+- **[xuliang2024/video-watermark-remover](https://github.com/xuliang2024/video-watermark-remover)** (`★ 405`)
+  _开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing._
+
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 483061`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 483440`)
   _Reverse engineer anything with agents, from app behavior down to native binaries._
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459730`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459743`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252936`)
+- **[react/react](https://github.com/react/react)** (`★ 252949`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28065`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28076`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
 - **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23552`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17842`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17843`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) &nbsp; `▲ 443 pts` &nbsp; `💬 216`
-- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) &nbsp; `▲ 158 pts` &nbsp; `💬 59`
-- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) &nbsp; `▲ 113 pts` &nbsp; `💬 35`
-- [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas) &nbsp; `▲ 76 pts` &nbsp; `💬 10`
-- [GTA VI Ported to the Browser](https://grandtheftgta.com/) &nbsp; `▲ 4 pts` &nbsp; `💬 0`
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) &nbsp; `▲ 145 pts` &nbsp; `💬 68`
+- [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum) &nbsp; `▲ 89 pts` &nbsp; `💬 28`
+- [Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm) &nbsp; `▲ 51 pts` &nbsp; `💬 16`
+- [The US Lock of the Web: Let's Talk about Let's Encrypt](https://ache.one/notes/the-us-lock-of-the-web) &nbsp; `▲ 56 pts` &nbsp; `💬 36`
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) &nbsp; `▲ 200 pts` &nbsp; `💬 78`
 
 ---
 
