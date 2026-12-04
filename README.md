@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-03</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-04</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -12,30 +12,30 @@
 - **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** (`★ 1159`)
   _Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute._
 
-- **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** (`★ 803`)
+- **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** (`★ 867`)
   _An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device._
 
-- **[firecrawl/yoji](https://github.com/firecrawl/yoji)** (`★ 510`)
-  _yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters._
+- **[tshadofr/Leila](https://github.com/tshadofr/Leila)** (`★ 533`)
+  _GTA 6 on PC with one click. All the public port work merged with my own, in one launcher._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 487892`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 489002`)
   _Reverse engineer anything with agents, from app behavior down to native binaries._
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459888`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459915`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252701`)
+- **[react/react](https://github.com/react/react)** (`★ 252728`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28143`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28162`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23552`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17853`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17855`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,9 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) &nbsp; `▲ 134 pts` &nbsp; `💬 73`
-- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) &nbsp; `▲ 2312 pts` &nbsp; `💬 1127`
-- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) &nbsp; `▲ 520 pts` &nbsp; `💬 440`
-- [Dfdu: Fast disk usage browser for the terminal and desktop](https://github.com/jordond/dfdu) &nbsp; `▲ 65 pts` &nbsp; `💬 19`
-- [AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem) &nbsp; `▲ 168 pts` &nbsp; `💬 143`
+- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) &nbsp; `▲ 58 pts` &nbsp; `💬 14`
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) &nbsp; `▲ 254 pts` &nbsp; `💬 138`
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) &nbsp; `▲ 605 pts` &nbsp; `💬 294`
 
 ---
 
