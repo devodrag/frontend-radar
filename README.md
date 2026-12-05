@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** (`★ 1161`)
+- **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** (`★ 1162`)
   _Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute._
 
-- **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** (`★ 895`)
+- **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** (`★ 910`)
   _An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device._
 
-- **[Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board)** (`★ 303`)
+- **[Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board)** (`★ 328`)
   _懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)_
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 489662`)
-  _Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries._
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 490281`)
+  _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459927`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459949`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252405`)
+- **[react/react](https://github.com/react/react)** (`★ 252427`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28167`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28185`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
 - **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17856`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17857`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) &nbsp; `▲ 199 pts` &nbsp; `💬 69`
-- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) &nbsp; `▲ 51 pts` &nbsp; `💬 4`
-- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) &nbsp; `▲ 24 pts` &nbsp; `💬 19`
-- [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/) &nbsp; `▲ 182 pts` &nbsp; `💬 44`
-- [Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/) &nbsp; `▲ 119 pts` &nbsp; `💬 20`
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) &nbsp; `▲ 288 pts` &nbsp; `💬 136`
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) &nbsp; `▲ 66 pts` &nbsp; `💬 23`
+- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) &nbsp; `▲ 208 pts` &nbsp; `💬 74`
+- [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) &nbsp; `▲ 229 pts` &nbsp; `💬 158`
+- [Website where an animated cat generates your password](https://www.catpassword.com) &nbsp; `▲ 129 pts` &nbsp; `💬 45`
 
 ---
 
