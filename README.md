@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** (`★ 514`)
-  _Fast terminal apps in TypeScript, compiled to native_
-
-- **[BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)** (`★ 418`)
+- **[BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)** (`★ 624`)
   _小电视空降助手（Re 复活版？）_
 
-- **[coytx/gora](https://github.com/coytx/gora)** (`★ 412`)
+- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** (`★ 611`)
+  _Fast terminal apps in TypeScript, compiled to native_
+
+- **[coytx/gora](https://github.com/coytx/gora)** (`★ 419`)
   _A whole AI team. In one app, on your server. Made in Armenia and Russia._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 491512`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 492470`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459994`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460034`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252482`)
+- **[react/react](https://github.com/react/react)** (`★ 252506`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28204`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28215`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23550`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17862`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17867`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,10 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) &nbsp; `▲ 786 pts` &nbsp; `💬 291`
-- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) &nbsp; `▲ 97 pts` &nbsp; `💬 26`
-- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) &nbsp; `▲ 746 pts` &nbsp; `💬 283`
-- [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536) &nbsp; `▲ 118 pts` &nbsp; `💬 45`
-- [Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion) &nbsp; `▲ 72 pts` &nbsp; `💬 27`
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) &nbsp; `▲ 177 pts` &nbsp; `💬 23`
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) &nbsp; `▲ 157 pts` &nbsp; `💬 55`
+- [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/) &nbsp; `▲ 671 pts` &nbsp; `💬 136`
+- [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/) &nbsp; `▲ 288 pts` &nbsp; `💬 59`
 
 ---
 
