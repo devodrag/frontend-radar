@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-06</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-07</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** (`★ 1151`)
-  _Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute._
-
-- **[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)** (`★ 923`)
-  _An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device._
-
-- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** (`★ 471`)
+- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** (`★ 514`)
   _Fast terminal apps in TypeScript, compiled to native_
 
+- **[BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)** (`★ 418`)
+  _小电视空降助手（Re 复活版？）_
+
+- **[coytx/gora](https://github.com/coytx/gora)** (`★ 412`)
+  _A whole AI team. In one app, on your server. Made in Armenia and Russia._
+
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 491180`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 491512`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459980`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 459994`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252463`)
+- **[react/react](https://github.com/react/react)** (`★ 252482`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28197`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28204`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23550`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17863`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17862`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) &nbsp; `▲ 316 pts` &nbsp; `💬 67`
-- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) &nbsp; `▲ 85 pts` &nbsp; `💬 3`
-- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) &nbsp; `▲ 288 pts` &nbsp; `💬 135`
-- [Making It Easier to Build and Ship Games on Xbox](https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/) &nbsp; `▲ 52 pts` &nbsp; `💬 16`
-- [Designspace Theory](https://superpolator.com/designspace.html) &nbsp; `▲ 3 pts` &nbsp; `💬 0`
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) &nbsp; `▲ 786 pts` &nbsp; `💬 291`
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) &nbsp; `▲ 97 pts` &nbsp; `💬 26`
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) &nbsp; `▲ 746 pts` &nbsp; `💬 283`
+- [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536) &nbsp; `▲ 118 pts` &nbsp; `💬 45`
+- [Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion) &nbsp; `▲ 72 pts` &nbsp; `💬 27`
 
 ---
 
