@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-09</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-11</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)** (`★ 907`)
+- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** (`★ 1756`)
+  _Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)_
+
+- **[BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)** (`★ 1147`)
   _小电视空降助手（Re 复活版？）_
 
-- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** (`★ 722`)
-  _Fast terminal apps in TypeScript, compiled to native_
-
-- **[bruceblay/materia-ui](https://github.com/bruceblay/materia-ui)** (`★ 647`)
-  _No description provided._
+- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 811`)
+  _Deterministic simulation and model-based testing. Verify your code._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 494694`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 495797`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460125`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460158`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252495`)
+- **[react/react](https://github.com/react/react)** (`★ 252513`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28256`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28269`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23552`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17883`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17888`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) &nbsp; `▲ 624 pts` &nbsp; `💬 196`
-- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) &nbsp; `▲ 207 pts` &nbsp; `💬 101`
-- [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) &nbsp; `▲ 107 pts` &nbsp; `💬 22`
-- [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197) &nbsp; `▲ 488 pts` &nbsp; `💬 238`
-- [SwiftCrossUI](https://swiftcrossui.dev) &nbsp; `▲ 157 pts` &nbsp; `💬 44`
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) &nbsp; `▲ 408 pts` &nbsp; `💬 244`
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/) &nbsp; `▲ 128 pts` &nbsp; `💬 64`
+- [Evangelion UI](https://www.ff.bio/ui/evangelion) &nbsp; `▲ 305 pts` &nbsp; `💬 65`
+- [Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus) &nbsp; `▲ 17 pts` &nbsp; `💬 3`
+- [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) &nbsp; `▲ 418 pts` &nbsp; `💬 302`
 
 ---
 
