@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-11</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-12</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** (`★ 1756`)
+- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** (`★ 2649`)
   _Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)_
 
-- **[BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin)** (`★ 1147`)
-  _小电视空降助手（Re 复活版？）_
-
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 811`)
+- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 1524`)
   _Deterministic simulation and model-based testing. Verify your code._
 
+- **[DominikScholz/walzer](https://github.com/DominikScholz/walzer)** (`★ 717`)
+  _The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed._
+
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 495797`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 496719`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460158`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460189`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252513`)
+- **[react/react](https://github.com/react/react)** (`★ 252539`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28269`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28275`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23549`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17888`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17893`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,10 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) &nbsp; `▲ 408 pts` &nbsp; `💬 244`
-- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/) &nbsp; `▲ 128 pts` &nbsp; `💬 64`
-- [Evangelion UI](https://www.ff.bio/ui/evangelion) &nbsp; `▲ 305 pts` &nbsp; `💬 65`
-- [Building an optical device to set high altitude balloon's camera](https://www.growmesh.io/posts/balloon-camera-focus) &nbsp; `▲ 17 pts` &nbsp; `💬 3`
-- [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) &nbsp; `▲ 418 pts` &nbsp; `💬 302`
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) &nbsp; `▲ 1126 pts` &nbsp; `💬 638`
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) &nbsp; `▲ 109 pts` &nbsp; `💬 27`
+- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) &nbsp; `▲ 94 pts` &nbsp; `💬 21`
+- [Designing fault-tolerant industrial networks: Lessons learned the hard way](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn) &nbsp; `▲ 58 pts` &nbsp; `💬 4`
 
 ---
 
