@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-13</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-14</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** (`★ 2900`)
+- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** (`★ 3092`)
   _Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)_
 
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 1666`)
+- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 1743`)
   _Deterministic simulation and model-based testing. Verify your code._
 
-- **[DominikScholz/walzer](https://github.com/DominikScholz/walzer)** (`★ 748`)
-  _The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed._
+- **[haskaomni/koma-rig](https://github.com/haskaomni/koma-rig)** (`★ 378`)
+  _No description provided._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 497479`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 498423`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460204`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460221`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 252564`)
+- **[react/react](https://github.com/react/react)** (`★ 252570`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28293`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28303`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23551`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23549`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17898`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17897`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,11 +52,10 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) &nbsp; `▲ 243 pts` &nbsp; `💬 113`
-- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) &nbsp; `▲ 93 pts` &nbsp; `💬 48`
-- [Building a 3″ 1S Toothpick FPV Drone](https://www.jakobmaier.at/posts/3-inch-toothpick-drone/) &nbsp; `▲ 25 pts` &nbsp; `💬 3`
-- [Show HN: No Slop UI](https://no-slop-ui.dev/) &nbsp; `▲ 98 pts` &nbsp; `💬 75`
-- [Show HN: Building a peer to peer "internet"](https://github.com/plainprince/pwb) &nbsp; `▲ 209 pts` &nbsp; `💬 121`
+- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) &nbsp; `▲ 301 pts` &nbsp; `💬 142`
+- [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/) &nbsp; `▲ 25 pts` &nbsp; `💬 4`
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) &nbsp; `▲ 312 pts` &nbsp; `💬 225`
+- [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/) &nbsp; `▲ 76 pts` &nbsp; `💬 16`
 
 ---
 
