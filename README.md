@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-15</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-16</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** (`★ 3346`)
-  _LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台_
-
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 1844`)
+- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 1907`)
   _Deterministic simulation and model-based testing. Verify your code._
 
-- **[philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet)** (`★ 1553`)
-  _Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture._
+- **[future-agi/omega](https://github.com/future-agi/omega)** (`★ 920`)
+  _Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)_
+
+- **[soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity)** (`★ 239`)
+  _Web4 - the human-only layer of the internet. Proof of personhood, Proof-of-Process for content, an Agent Shield against AI crawlers, and a sealed archive of the pre-2022 human web._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 499776`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 500762`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460267`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460287`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251811`)
+- **[react/react](https://github.com/react/react)** (`★ 251416`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28321`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28336`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23550`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23552`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17902`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17905`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -52,10 +52,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) &nbsp; `▲ 395 pts` &nbsp; `💬 162`
-- [Skydive](https://openai.com/index/meet-skydive/) &nbsp; `▲ 1264 pts` &nbsp; `💬 1107`
-- [Qualcomm builds its next flagship phone chip like a laptop processor](https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html) &nbsp; `▲ 10 pts` &nbsp; `💬 0`
-- [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor) &nbsp; `▲ 259 pts` &nbsp; `💬 78`
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) &nbsp; `▲ 307 pts` &nbsp; `💬 54`
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) &nbsp; `▲ 1894 pts` &nbsp; `💬 974`
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) &nbsp; `▲ 307 pts` &nbsp; `💬 54`
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) &nbsp; `▲ 1894 pts` &nbsp; `💬 974`
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) &nbsp; `▲ 31 pts` &nbsp; `💬 7`
 
 ---
 
