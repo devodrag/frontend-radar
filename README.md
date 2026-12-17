@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-16</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-17</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,30 +9,30 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** (`★ 1953`)
-  _Deterministic simulation and model-based testing. Verify your code._
-
-- **[future-agi/omega](https://github.com/future-agi/omega)** (`★ 1404`)
-  _Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)_
-
-- **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)** (`★ 266`)
+- **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)** (`★ 447`)
   _🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok._
 
+- **[current/matter](https://github.com/current/matter)** (`★ 317`)
+  _The best way to control Claude Code, Codex and more from any computer or phone_
+
+- **[felixpy/tailfin](https://github.com/felixpy/tailfin)** (`★ 272`)
+  _A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights._
+
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 501641`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 501838`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460330`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460312`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251435`)
+- **[react/react](https://github.com/react/react)** (`★ 251439`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28356`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28357`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23552`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23550`)
   _✍ It has never been so easy to document your things!_
 
 - **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17909`)
@@ -52,10 +52,10 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) &nbsp; `▲ 450 pts` &nbsp; `💬 212`
-- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) &nbsp; `▲ 263 pts` &nbsp; `💬 174`
-- [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote) &nbsp; `▲ 230 pts` &nbsp; `💬 91`
-- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) &nbsp; `▲ 389 pts` &nbsp; `💬 77`
+- [The end of Anna's Archive](https://annas-archive.gl/) &nbsp; `▲ 2323 pts` &nbsp; `💬 550`
+- [Own Your Phone Initiative](https://www.ownyourphone.org/) &nbsp; `▲ 675 pts` &nbsp; `💬 222`
+- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) &nbsp; `▲ 92 pts` &nbsp; `💬 18`
+- [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote) &nbsp; `▲ 283 pts` &nbsp; `💬 123`
 
 ---
 
