@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-22</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-23</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** (`★ 1660`)
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** (`★ 1733`)
   _Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP_
 
-- **[xuliang2024/lowb](https://github.com/xuliang2024/lowb)** (`★ 878`)
-  _AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker._
+- **[3merillon/mote](https://github.com/3merillon/mote)** (`★ 360`)
+  _Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU._
 
-- **[wesbos/freshbos](https://github.com/wesbos/freshbos)** (`★ 419`)
-  _Self-hosted invoicing and accounting software for Freshbooks refugees _
+- **[wy51ai/weduboard](https://github.com/wy51ai/weduboard)** (`★ 263`)
+  _No description provided._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 506884`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 507904`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460458`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460503`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251536`)
+- **[react/react](https://github.com/react/react)** (`★ 251596`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28436`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28502`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
 - **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23548`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17921`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17928`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -49,11 +49,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) &nbsp; `▲ 860 pts` &nbsp; `💬 289`
-- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) &nbsp; `▲ 52 pts` &nbsp; `💬 9`
-- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) &nbsp; `▲ 860 pts` &nbsp; `💬 289`
-- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) &nbsp; `▲ 52 pts` &nbsp; `💬 9`
-- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) &nbsp; `▲ 1000 pts` &nbsp; `💬 1161`
+- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) &nbsp; `▲ 935 pts` &nbsp; `💬 530`
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) &nbsp; `▲ 1270 pts` &nbsp; `💬 256`
+- [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) &nbsp; `▲ 267 pts` &nbsp; `💬 57`
+- [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/) &nbsp; `▲ 62 pts` &nbsp; `💬 15`
+- [Web images leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information) &nbsp; `▲ 26 pts` &nbsp; `💬 7`
 
 ---
 
