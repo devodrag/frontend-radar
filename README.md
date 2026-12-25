@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** (`★ 1796`)
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** (`★ 1805`)
   _Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP_
 
-- **[xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)** (`★ 815`)
-  _LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。_
-
-- **[ichioda/captain](https://github.com/ichioda/captain)** (`★ 524`)
+- **[ichioda/captain](https://github.com/ichioda/captain)** (`★ 557`)
   _Full feature multi-service captcha solver_
 
+- **[3merillon/mote](https://github.com/3merillon/mote)** (`★ 397`)
+  _Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU._
+
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 509923`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 510550`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460535`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460565`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251550`)
+- **[react/react](https://github.com/react/react)** (`★ 251584`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28648`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28669`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
 - **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23549`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17934`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17938`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -49,11 +49,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) &nbsp; `▲ 939 pts` &nbsp; `💬 344`
-- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) &nbsp; `▲ 636 pts` &nbsp; `💬 88`
-- [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine) &nbsp; `▲ 41 pts` &nbsp; `💬 34`
-- [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/) &nbsp; `▲ 87 pts` &nbsp; `💬 17`
-- [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui) &nbsp; `▲ 48 pts` &nbsp; `💬 25`
+- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) &nbsp; `▲ 143 pts` &nbsp; `💬 43`
+- [The Grug Brained Developer (2022)](https://grugbrain.dev/) &nbsp; `▲ 296 pts` &nbsp; `💬 89`
+- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) &nbsp; `▲ 143 pts` &nbsp; `💬 43`
+- [The Grug Brained Developer (2022)](https://grugbrain.dev/) &nbsp; `▲ 296 pts` &nbsp; `💬 89`
+- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) &nbsp; `▲ 131 pts` &nbsp; `💬 61`
 
 ---
 
