@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-25</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-26</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** (`★ 1805`)
-  _Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP_
+- **[nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)** (`★ 371`)
+  _Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)_
 
-- **[ichioda/captain](https://github.com/ichioda/captain)** (`★ 557`)
-  _Full feature multi-service captcha solver_
+- **[ComposioHQ/botstack](https://github.com/ComposioHQ/botstack)** (`★ 301`)
+  _Deploy your own always-on AI bots to Vercel with one command._
 
-- **[3merillon/mote](https://github.com/3merillon/mote)** (`★ 397`)
-  _Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU._
+- **[erkamyaman/blood-native](https://github.com/erkamyaman/blood-native)** (`★ 277`)
+  _Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 510550`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 510833`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460565`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460573`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251584`)
+- **[react/react](https://github.com/react/react)** (`★ 251596`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28669`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28680`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23549`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23548`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17938`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17939`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -49,11 +49,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) &nbsp; `▲ 143 pts` &nbsp; `💬 43`
-- [The Grug Brained Developer (2022)](https://grugbrain.dev/) &nbsp; `▲ 296 pts` &nbsp; `💬 89`
-- [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) &nbsp; `▲ 143 pts` &nbsp; `💬 43`
-- [The Grug Brained Developer (2022)](https://grugbrain.dev/) &nbsp; `▲ 296 pts` &nbsp; `💬 89`
-- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) &nbsp; `▲ 131 pts` &nbsp; `💬 61`
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) &nbsp; `▲ 676 pts` &nbsp; `💬 215`
+- [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone) &nbsp; `▲ 39 pts` &nbsp; `💬 8`
+- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) &nbsp; `▲ 83 pts` &nbsp; `💬 52`
+- [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/) &nbsp; `▲ 93 pts` &nbsp; `💬 58`
+- [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) &nbsp; `▲ 35 pts` &nbsp; `💬 1`
 
 ---
 
