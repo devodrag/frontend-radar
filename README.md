@@ -1,6 +1,6 @@
 <div align="center">
   <p><code><b>( • ) FRONTEND TECH RADAR &nbsp;|&nbsp; AUTOMATED DAILY PULSE</b></code></p>
-  <h1><b>FRONTEND RADAR // 2026-12-26</b></h1>
+  <h1><b>FRONTEND RADAR // 2026-12-27</b></h1>
   <p>Curated telemetry on TypeScript, React, Next.js, Design Systems, and Web Performance.</p>
 </div>
 
@@ -9,30 +9,30 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)** (`★ 402`)
+- **[nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)** (`★ 408`)
   _Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)_
 
-- **[erkamyaman/blood-native](https://github.com/erkamyaman/blood-native)** (`★ 333`)
+- **[erkamyaman/blood-native](https://github.com/erkamyaman/blood-native)** (`★ 366`)
   _Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native._
 
-- **[ComposioHQ/botstack](https://github.com/ComposioHQ/botstack)** (`★ 316`)
+- **[ComposioHQ/botstack](https://github.com/ComposioHQ/botstack)** (`★ 317`)
   _Deploy your own always-on AI bots to Vercel with one command._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 511412`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 511735`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460594`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460612`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251633`)
+- **[react/react](https://github.com/react/react)** (`★ 251655`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28706`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28720`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
-- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23548`)
+- **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23547`)
   _✍ It has never been so easy to document your things!_
 
 - **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17940`)
@@ -49,10 +49,11 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [Simpler, Faster, Alternative to Nix](https://namios.dev/#) &nbsp; `▲ 137 pts` &nbsp; `💬 65`
-- [We are investigating a security incident affecting the Gem platform](https://status.gem.com) &nbsp; `▲ 19 pts` &nbsp; `💬 8`
-- [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/) &nbsp; `▲ 307 pts` &nbsp; `💬 151`
-- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) &nbsp; `▲ 176 pts` &nbsp; `💬 101`
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) &nbsp; `▲ 725 pts` &nbsp; `💬 308`
+- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) &nbsp; `▲ 103 pts` &nbsp; `💬 20`
+- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) &nbsp; `▲ 239 pts` &nbsp; `💬 55`
+- [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/) &nbsp; `▲ 100 pts` &nbsp; `💬 28`
+- [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/) &nbsp; `▲ 13 pts` &nbsp; `💬 17`
 
 ---
 
