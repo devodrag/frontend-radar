@@ -9,33 +9,33 @@
 ### <code>( 01 ) // TRENDING UI & CLIENT TOOLS</code>
 
 #### **TYPESCRIPT & CORE**
-- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** (`★ 2159`)
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** (`★ 2170`)
   _GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts._
 
-- **[andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot)** (`★ 1362`)
+- **[andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot)** (`★ 1404`)
   _An anime character built from code in Clay Engine_
 
-- **[EddizEge/nobody](https://github.com/EddizEge/nobody)** (`★ 1251`)
+- **[EddizEge/nobody](https://github.com/EddizEge/nobody)** (`★ 1290`)
   _A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans._
 
 #### **REACT & NEXT.JS**
-- **[morluto/rea](https://github.com/morluto/rea)** (`★ 518405`)
+- **[morluto/rea](https://github.com/morluto/rea)** (`★ 519132`)
   _Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools_
 
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460763`)
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** (`★ 460789`)
   _freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free._
 
-- **[react/react](https://github.com/react/react)** (`★ 251790`)
+- **[react/react](https://github.com/react/react)** (`★ 251823`)
   _The library for web and native user interfaces._
 
 #### **UI, DESIGN SYSTEMS & CSS**
-- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28848`)
+- **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** (`★ 28854`)
   _The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code._
 
 - **[pedronauck/docz](https://github.com/pedronauck/docz)** (`★ 23545`)
   _✍ It has never been so easy to document your things!_
 
-- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17962`)
+- **[gztchan/awesome-design](https://github.com/gztchan/awesome-design)** (`★ 17966`)
   _🌟 Curated design resources from all over the world._
 
 #### **TOOLING & WEB PERFORMANCE**
@@ -49,10 +49,9 @@
 
 ### <code>( 02 ) // WEB & UI DISCUSSIONS</code>
 
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) &nbsp; `▲ 569 pts` &nbsp; `💬 139`
-- [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/) &nbsp; `▲ 151 pts` &nbsp; `💬 96`
-- [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf) &nbsp; `▲ 56 pts` &nbsp; `💬 12`
-- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) &nbsp; `▲ 310 pts` &nbsp; `💬 55`
+- [Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) &nbsp; `▲ 197 pts` &nbsp; `💬 103`
+- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) &nbsp; `▲ 97 pts` &nbsp; `💬 55`
+- [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) &nbsp; `▲ 157 pts` &nbsp; `💬 26`
 
 ---
 
